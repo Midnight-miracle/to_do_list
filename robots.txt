@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://todolist-bay-mu.vercel.app/sitemap.xml
